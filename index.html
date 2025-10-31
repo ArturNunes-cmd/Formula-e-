@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+  <title>Carro de formula-e</title>
+  <link rel="icon" type="image/png" href="imagens/logo2.png">
+</head>
+<body>
+  
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#"> <img src="imagens/logo1.png" id="logo">Bem-vindo</a>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="#carro">Carro</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#motor">Motor</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#Equipes">Equipes</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#Corredores">Corredores</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1 class="text-center mt-5" id="carro">Carro de Fórmula E</h1>
+    <div class="row mt-4">
+      <div class="col-md-6">
+        <div id="carouselExampleFade" class="carousel slide carousel-fade">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="imagens/carro1.webp" class="d-block w-100" alt="">
+            </div>
+            <div class="carousel-item">
+              <img src="imagens/carro2.webp" class="d-block w-100" alt="">
+            </div>
+            <div class="carousel-item">
+              <img src="imagens/carro3.jpg" class="d-block w-100" alt="">
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <h2>Sobre o Carro</h2>
+        <p>O carro de Fórmula E é projetado para corridas elétricas em circuitos urbanos. Ele combina tecnologia
+          avançada com sustentabilidade, oferecendo uma experiência emocionante e ecológica.Os carros de
+          Fórmula E são monopostos elétricos, utilizados no Campeonato Mundial da ABB FIA Fórmula E, uma
+          competição de automobilismo de rodas abertas que promove o desenvolvimento de tecnologias
+          sustentáveis e renováveis. Estes veículos são projetados para atingir velocidades elevadas e
+          oferecer uma experiência de corrida emocionante, enquanto demonstram a viabilidade da eletrificação
+          no mundo do automobilismo</p>
+      </div>
+    </div>
+  </div>
+
+  <h3>Materiais</h3>
+  <ul>
+    <li id="FibradeCarbono">Fibra de Carbono</li>
+    <li>A fibra de carbono é um material leve e resistente, utilizado em diversas partes do carro, como o chassi e a
+      carroceria. A Fórmula E também utiliza fibra de carbono reciclada para a construção do chassi. </li>
+    <li id="Linho">Linho</li>
+    <li>O linho é uma fibra natural que é usada na construção da carroceria, contribuindo para a sustentabilidade do
+      carro. </li>
+    <li id="BateriadeÍonsdeLítio">Bateria de Íons de Lítio</li>
+    <li>A bateria é um componente essencial do carro elétrico, responsável por armazenar e fornecer energia para o
+      motor. A Fórmula E utiliza baterias de íons de lítio fabricadas pela Williams Advanced Engineering. </li>
+    <li id="Alumínio">Alumínio</li>
+    <li>O alumínio é usado na construção do chassi, contribuindo para a leveza e resistência do carro</li>
+    <li id="Pneus">Pneus</li>
+    <li>A Fórmula E utiliza pneus específicos para carros elétricos, com um alto nível de pegada e aderência, além
+      de serem parcialmente reciclados após as corridas</li>
+    <li id="CarbonetodeSilício">Carboneto de Silício</li>
+    <li>A Fórmula E também utiliza o carboneto de silício, um semicondutor que aumenta a eficiência dos motores.
+    </li>
+  </ul>
+
+  <h4 id="motor">Motor</h4>
+  <div class="row my-3">
+    <div class="col-lg-6">
+      <div class="card">
+        <img src="imagens/motor.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Imagem meramente ilustrativa</h5>
+          <p class="card-text">Por direitos autorais não foi psssível encontrar uma foto do motor de alguma
+            equipe</p>
+          <!-- Button trigger modal -->
+          <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+            Vídeo de como é um carro da Fórmula E
+          </button>
+
+          <!-- Modal -->
+          <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+            aria-hidden="true">
+            <div class="modal-dialog">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title fs-5" id="exampleModalLabel"></h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                  <iframe width="100%" height="315" src="https://www.youtube.com/embed/FVHvKEpNOKo?si=nu2XntcVC2fRLLg2"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-lg-4">
+      <p>O motor de um carro de Fórmula E é um componente crucial que converte energia elétrica em movimento. Ele
+        é
+        projetado para ser altamente eficiente, leve e potente, permitindo que os carros atinjam altas
+        velocidades
+        em circuitos urbanos. Os motores são alimentados por baterias de íons de lítio, que armazenam energia
+        elétrica e a fornecem ao motor durante as corridas.</p>
+      <p> <strong>O Modo de Ataque na Fórmula E (Attack Mode)</strong>é uma característica estratégica que confere
+        aos pilotos potência extra durante um período limitado da corrida. Para ativá-lo, o piloto deve primeiro
+        pressionar um botão no volante para armar o sistema e, em seguida, passar por uma zona de ativação na
+        pista, que geralmente está fora da linha ideal de corrida. </p>
+    </div>
+  </div>
+
+
+  <table class="table">
+    <thead>
+      <tr>
+        <th scope="col">Comparação</th>
+        <th scope="col">Fórmula 1 (F1)</th>
+        <th scope="col">Fórmula E (FE) Gen3</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Tipo de motor</th>
+        <td>Combustão interna</td>
+        <td>Elétrico</td>
+      </tr>
+      <tr>
+        <th scope="row">Velocidade Máxima</th>
+        <td>Cerca de 370 km/h</td>
+        <td>Cerca de 320 km/h (Gen3), mais com o Gen3 Evo</td>
+      </tr>
+      <tr>
+        <th scope="row">Potência</th>
+        <td>Muito alta, com sistemas híbridos</td>
+        <td>Considerável, focando na eficiência e sustentabilidade</td>
+      </tr>
+      <tr>
+        <th scope="row">Tecnologia</th>
+        <td>Avançada em aerodinâmica, suspensão e sistemas de freio</td>
+        <td>Foco em baterias, eletrônica de potência e sistemas de refrigeração</td>
+      </tr>
+      <tr>
+        <th scope="row">Objetivo</th>
+        <td>Competição e desenvolvimento tecnológico</td>
+        <td>Sustentabilidade, mobilidade elétrica e inovação</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h6 id="Equipes">Equipes</h6>
+  <table>
+    <thead>
+      <tr>
+        <th id="logos">Equipe</th>
+        <th id="descrição">Descrição</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td> <img src="imagens/DS-Penske.jpeg" id="Ds"></td>
+        <td>Ds-penske</td>
+        <td class="description">
+          <p style="margin-bottom: 5px;"><strong>Fundação:</strong> 2014</p>
+          <p style="margin-bottom: 5px;"><strong>Base:</strong> Silverstone, Reino Unido</p>
+          <p style="margin-bottom: 5px;"><strong>Fundadores:</strong> Jay Penske (Dragon Racing); parceria com DS
+            Automobiles </p>
+          <p><strong>Destaques:</strong> A equipe começou como Dragon Racing e, ao longo dos anos, formou parcerias
+            estratégicas, incluindo a atual com a DS Automobiles. A união visa combinar a experiência de corrida da
+            Penske com a tecnologia elétrica da DS.</p>
+        </td>
+      </tr>
+      <tr>
+        <td> <img src="imagens/andretti.png" class="jaguar"></td>
+        <td>Andretti</td>
+        <td class="description">
+          <p style="margin-bottom: 5px;"><strong>Fundação:</strong> 2014</p>
+          <p style="margin-bottom: 5px;"><strong>Base:</strong> Indianápolis, EUA</p>
+          <p style="margin-bottom: 5px;"><strong>Fundadores:</strong> Michael Andretti</p>
+          <p><strong>Destaques:</strong> A equipe Andretti é uma das fundadoras da Fórmula E, participando desde a
+            temporada inaugural. Com uma rica herança no automobilismo americano, a equipe tem se destacado por sua
+            consistência e desenvolvimento contínuo.</p>
+        </td>
+      </tr>
+      <tr>
+        <td> <img src="imagens/envision.jpeg" class="jaguar"></td>
+        <td>Envision</td>
+        <td class="description">
+          <p style="margin-bottom: 5px;"><strong>Fundação:</strong> 2014</p>
+          <p style="margin-bottom: 5px;"><strong>Base:</strong> Silverstone, Reino Unido </p>
+          <p style="margin-bottom: 5px;"><strong>Fundadores:</strong> Richard Branson (Virgin Racing); posteriormente
+            adquirida pela Envision Group</p>
+          <p><strong>Destaques:</strong> Originalmente lançada como Virgin Racing, a equipe foi adquirida pela Envision
+            Group, uma empresa chinesa de energia renovável. A equipe tem sido competitiva, frequentemente disputando
+            posições no topo do campeonato.</p>
+        </td>
+      </tr>
+      <tr>
+        <td> <img src="imagens/jaguar.png" class="jaguar"></td>
+        <td>Jaguar TCS Racing</td>
+        <td class="description">
+          <p style="margin-bottom: 5px;"><strong>Fundação:</strong> 2016</p>
+          <p style="margin-bottom: 5px;"><strong>Base:</strong> Coventry, Reino Unido</p>
+          <p style="margin-bottom: 5px;"><strong>Fundadores:</strong> Jaguar Land Rover</p>
+          <p><strong>Destaques:</strong> A Jaguar retornou ao automobilismo com sua entrada na Fórmula E em 2016, após
+            um hiato desde 2004. A equipe utiliza a competição como plataforma para desenvolver tecnologias sustentáveis
+            para seus veículos elétricos de produção</p>
+        </td>
+      </tr>
+      <tr>
+        <td> <img src="imagens/kiro.jpeg" class="jaguar"></td>
+        <td>Kiro</td>
+        <td class="description">
+          <p style="margin-bottom: 5px;"><strong>Fundação:</strong> 2013</p>
+          <p style="margin-bottom: 5px;"><strong>Base:</strong> Espanha</p>
+          <p style="margin-bottom: 5px;"><strong>Fundadores:</strong> Parceria entre Cupra (marca da SEAT) e Kiro Racing
+          </p>
+          <p><strong>Destaques:</strong> A Cupra uniu-se à Kiro Racing para formar uma nova equipe na Fórmula E,
+            utilizando o trem de força Porsche 99X Electric.</p>
+        </td>
+      </tr>
+      <tr>
+        <td> <img src="imagens/lola.png" class="jaguar"></td>
+        <td>Lola yamaha</td>
+        <td class="description">
+          <p style="margin-bottom: 5px;"><strong>Fundação:</strong> 2024 (parceria entre Lola Cars, Yamaha Motor e ABT
+            Sportsline)</p>
+          <p style="margin-bottom: 5px;"><strong>Base:</strong> Reino Unido (Lola), Japão (Yamaha), Alemanha (ABT)</p>
+          <p style="margin-bottom: 5px;"><strong>Fundadores:</strong> Parceria entre Lola Cars, Yamaha Motor e ABT
+            Sportsline</p>
+          <p><strong>Destaques:</strong> A equipe é uma colaboração entre três entidades com rica herança no
+            automobilismo. A Lola retorna às corridas após mais de uma década, a Yamaha traz sua expertise em motores
+            elétricos, e a ABT contribui com sua experiência em gerenciamento de equipes. </p>
+        </td>
+      </tr>
+      <tr>
+        <td> <img src="imagens/mahindra.jpeg" class="jaguar"></td>
+        <td>Mahindra</td>
+        <td class="description">
+          <p style="margin-bottom: 5px;"><strong>Fundação:</strong> 2011</p>
+          <p style="margin-bottom: 5px;"><strong>Base:</strong> Banbury, Reino Unido</p>
+          <p style="margin-bottom: 5px;"><strong>Fundadores:</strong> Mahindra & Mahindra Ltd.</p>
+          <p><strong>Destaques:</strong> A Mahindra Racing é a primeira equipe indiana a competir na Fórmula E,
+            participando desde a temporada inaugural. A equipe também teve presença no MotoGP antes de focar
+            exclusivamente nas corridas elétricas. </p>
+        </td>
+      </tr>
+      <tr>
+        <td> <img src="imagens/masserati.jepg.jpg" class="jaguar"></td>
+        <td>Masserati</td>
+        <td class="description">
+          <p style="margin-bottom: 5px;"><strong>Fundação:</strong> 2014</p>
+          <p style="margin-bottom: 5px;"><strong>Base:</strong> Mônaco</p>
+          <p style="margin-bottom: 5px;"><strong>Fundadores:</strong> Gildo Pastor (Venturi Racing); parceria com
+            Maserati</p>
+          <p><strong>Destaques:</strong> A equipe Venturi Racing se tornou MSG Racing e formou uma parceria com a
+            Maserati, marcando o retorno da marca italiana às corridas de monopostos após mais de seis décadas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td> <img src="imagens/mclaren.png" class="jaguar"></td>
+        <td>Mc laren</td>
+        <td class="description">
+          <p style="margin-bottom: 5px;"><strong>Fundação:</strong> 2022</p>
+          <p style="margin-bottom: 5px;"><strong>Base:</strong> Woking, Reino Unido</p>
+          <p style="margin-bottom: 5px;"><strong>Fundadores:</strong> McLaren Racing</p>
+          <p><strong>Destaques:</strong> A McLaren entrou na Fórmula E adquirindo a equipe Mercedes-EQ em 2022. A
+            parceria com NEOM, uma cidade futurista planejada na Arábia Saudita, reflete o compromisso da equipe com a
+            inovação e sustentabilidade.</p>
+        </td>
+      </tr>
+      <tr>
+        <td> <img src="imagens/nissa.jpeg" class="jaguar"></td>
+        <td>Nissan</td>
+        <td class="description">
+          <p style="margin-bottom: 5px;"><strong>Fundação:</strong>2018</p>
+          <p style="margin-bottom: 5px;"><strong>Base:</strong> Le Mans, França</p>
+          <p style="margin-bottom: 5px;"><strong>Fundadores:</strong> Nissan Motor Corporation</p>
+          <p><strong>Destaques:</strong> A Nissan assumiu a equipe da Renault na Fórmula E, continuando a tradição de
+            sucesso da equipe e trazendo sua própria abordagem tecnológica para as corridas elétricas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td> <img src="imagens/Porsche.png" class="jaguar"></td>
+        <td>Porsche</td>
+        <td class="description">
+          <p style="margin-bottom: 5px;"><strong>Fundação:</strong> 2016</p>
+          <p style="margin-bottom: 5px;"><strong>Base:</strong> Weissach, Alemanha</p>
+          <p style="margin-bottom: 5px;"><strong>Fundadores:</strong> Porsche AG, em parceria com TAG Heuer como
+            patrocinador-título</p>
+          <p><strong>Destaques:</strong> A Porsche ingressou na Fórmula E na temporada 2019–20, marcando sua entrada
+            oficial nas corridas
+            elétricas. A colaboração com a TAG Heuer reforça a herança de ambas as marcas no automobilismo, remontando
+            às
+            décadas de 1970 e 1980.</p>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h6 class="run" id="Corredores">Corredores</h6>
+
+  <div class="container text-center">
+    <div class="row row-cols-4">
+      <div class="col">
+        <div class="card espaco-card" style="width: 18rem;">
+          <img src="corredores/ds-penske1.png" class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">Jean-Éric Vergne, francês de 35 anos, corre pela DS Penske. Ele teve uma passagem pela
+              Fórmula 1 com a Toro Rosso entre 2012 e 2014 e foi piloto de testes da Ferrari. Vergne é o único bicampeão
+              da Fórmula E, tendo vencido as temporadas 2017–18 e 2018–19, e é conhecido por sua inteligência
+              estratégica e habilidades de corrida.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card espaco-card" style="width: 18rem;">
+          <img src="corredores/ds-penske2.pmg.png" class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">Maximilian Günther, alemão de 27 anos, é piloto da DS Penske. Ele começou sua carreira
+              no kart e progrediu através das categorias de base europeias. Günther estreou na Fórmula E em 2018 e já
+              conquistou várias vitórias, sendo reconhecido por sua velocidade em circuitos urbanos.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card espaco-card" style="width: 18rem;">
+          <img src="corredores/andretti1.png" class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">Jake Dennis, britânico de 29 anos, é piloto da Andretti. Ele começou no kart e passou
+              por várias categorias, incluindo a Fórmula 3 e o DTM. Dennis estreou na Fórmula E em 2020 e rapidamente se
+              destacou, vencendo corridas e sendo um dos principais candidatos ao título.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card espaco-card" style="width: 18rem;">
+          <img src="corredores/andretti2.png" class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">Nico Müller, suíço de 32 anos, também corre pela Andretti. Ele teve sucesso na Fórmula
+              Renault e na GP3 antes de competir no DTM, onde conquistou várias vitórias. Müller entrou na Fórmula E em
+              2019 e é conhecido por sua versatilidade e experiência.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container text-center">
+    <div class="row row-cols-4">
+      <div class="col">
+        <div class="card espaco-card" style="width: 18rem;">
+          <img src="corredores/envision1.png" class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">Robin Frijns, holandês de 33 anos, também corre pela Envision Racing. Ele venceu a
+              Fórmula Renault 3.5 em 2012 e teve passagens pelo DTM e outras categorias. Frijns é conhecido por sua
+              habilidade em ultrapassagens e por ser um piloto consistente na Fórmula E.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card espaco-card" style="width: 18rem;">
+          <img src="corredores/envision2.png" class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">Sébastien Buemi, suíço de 36 anos, compete pela Envision Racing. Ele teve uma carreira
+              na Fórmula 1 com a Toro Rosso e venceu o Campeonato Mundial de Endurance da FIA. Buemi foi campeão da
+              Fórmula E na temporada 2015–16 e é um dos pilotos mais experientes do grid.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card espaco-card" style="width: 18rem;">
+          <img src="corredores/jaguar1.png" class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">Nick Cassidy, também da Nova Zelândia e com 30 anos, é companheiro de equipe de Evans
+              na Jaguar TCS Racing. Ele teve uma carreira de sucesso no Japão, vencendo o Super GT em 2017 e a Super
+              Formula em 2019. Cassidy entrou na Fórmula E em 2020 e rapidamente se estabeleceu como um dos pilotos mais
+              rápidos do grid.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card espaco-card" style="width: 18rem;">
+          <img src="corredores/jaguar2.png" class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">Mitch Evans, neozelandês de 30 anos, compete pela Jaguar TCS Racing. Ele venceu a GP3
+              Series em 2012 e teve uma carreira sólida na GP2 antes de ingressar na Fórmula E em 2016. Evans é
+              conhecido por sua velocidade e por ser um dos principais contendores ao título nas últimas temporadas.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container text-center">
+    <div class="row row-cols-4">
+      <div class="col">
+        <div class="card espaco-card" style="width: 18rem;">
+          <img src="corredores/kiro1.png" class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">Dan Ticktum, britânico de 25 anos, é piloto da Cupra Kiro. Ele teve uma carreira
+              controversa nas categorias de base, incluindo a Fórmula 2, mas demonstrou velocidade e habilidade. Ticktum
+              entrou na Fórmula E em 2021 e é conhecido por seu estilo agressivo.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card espaco-card" style="width: 18rem;">
+          <img src="corredores/kiro2.png" class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">David Beckmann, alemão de 24 anos, também corre pela Cupra Kiro. Ele teve sucesso na
+              GP3 e na Fórmula 3 antes de entrar na Fórmula E. Beckmann é visto como um piloto promissor com potencial
+              para crescer na categoria.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card espaco-card" style="width: 18rem;">
+          <img src="corredores/lola1.png" class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">Zane Maloney, barbadense de 21 anos, também corre pela Lola Yamaha ABT. Ele venceu a
+              Fórmula 4 britânica em 2019 e teve uma carreira promissora nas categorias de base. Maloney é considerado
+              uma das jovens promessas do automobilismo.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card espaco-card" style="width: 18rem;">
+          <img src="corredores/lola2.png" class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">Lucas di Grassi, brasileiro de 40 anos, é piloto da Lola Yamaha ABT. Ele teve uma
+              carreira na Fórmula 1 com a Virgin e venceu o campeonato da Fórmula E na temporada 2016–17. Di Grassi é um
+              dos pilotos mais experientes e influentes da categoria.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container text-center">
+    <div class="row row-cols-4">
+      <div class="col">
+        <div class="card espaco-card" style="width: 18rem;">
+          <img src="corredores/mahindra1.png" class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">Nyck de Vries, holandês de 30 anos, compete pela Mahindra Racing. Ele foi campeão da
+              Fórmula 2 em 2019 e venceu o campeonato da Fórmula E na temporada 2020–21. De Vries teve uma breve
+              passagem pela Fórmula 1 com a AlphaTauri e é conhecido por sua velocidade e técnica.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card espaco-card" style="width: 18rem;">
+          <img src="corredores/mahindra2.png" class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">Edoardo Mortara, suíço de 37 anos, também corre pela Mahindra Racing. Ele teve sucesso
+              no DTM, onde conquistou várias vitórias, e entrou na Fórmula E em 2017. Mortara é reconhecido por sua
+              consistência e habilidade em circuitos urbanos.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card espaco-card" style="width: 18rem;">
+          <img src="corredores/masserati2.png" class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">Stoffel Vandoorne, belga de 32 anos, compete pela Maserati MSG Racing. Ele foi campeão
+              da GP2 em 2015 e teve uma passagem pela Fórmula 1 com a McLaren. Vandoorne venceu o campeonato da Fórmula
+              E na temporada 2021–22 e é conhecido por sua consistência e inteligência de corrida.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card espaco-card" style="width: 18rem;">
+          <img src="corredores/masserati1.png" class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">Jake Hughes, britânico de 30 anos, também corre pela Maserati MSG Racing. Ele teve
+              sucesso na Fórmula 3 e na GP3 antes de entrar na Fórmula E. Hughes é reconhecido por sua habilidade em
+              classificações e por ser um piloto técnico.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container text-center">
+    <div class="row row-cols-4">
+      <div class="col">
+        <div class="card espaco-card" style="width: 18rem;">
+          <img src="corredores/mclaren1.png" class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">Taylor Barnard, britânico de 19 anos, também corre pela NEOM McLaren. Ele é o piloto
+              mais jovem do grid e teve uma carreira promissora nas categorias de base, incluindo a Fórmula 4 e a
+              Fórmula Regional. Barnard é visto como uma das grandes promessas do automobilismo.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card espaco-card" style="width: 18rem;">
+          <img src="corredores/mclaren2.png" class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">Sam Bird, britânico de 38 anos, é piloto da NEOM McLaren. Ele teve uma carreira de
+              sucesso na GP2 e foi piloto de testes da Mercedes na Fórmula 1. Bird é um dos poucos pilotos a vencer em
+              todas as temporadas da Fórmula E até 2020, sendo reconhecido por sua agressividade e determinação.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card espaco-card" style="width: 18rem;">
+          <img src="corredores/nissan1.png" class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">Norman Nato, francês de 32 anos, também corre pela Nissan. Ele teve uma carreira sólida
+              nas categorias de base, incluindo a GP2 e a Fórmula Renault. Nato estreou na Fórmula E em 2020 e
+              conquistou sua primeira vitória na temporada seguinte, mostrando consistência e determinação.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card espaco-card" style="width: 18rem;">
+          <img src="corredores/nissan2.png" class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">Oliver Rowland, britânico de 32 anos, compete pela Nissan. Ele venceu a Fórmula Renault
+              3.5 em 2015 e foi piloto de desenvolvimento da Renault e da Williams na Fórmula 1. Rowland entrou na
+              Fórmula E em 2017 e é conhecido por sua agressividade e habilidade em classificações.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container text-center">
+    <div class="row row-cols-4">
+      <div class="col">
+        <div class="card espaco-card" style="width: 18rem;">
+          <img src="corredores/porsche1.png" class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">Pascal Wehrlein, alemão de 30 anos, é piloto da TAG Heuer Porsche. Ele iniciou sua
+              carreira no kart e rapidamente ascendeu nas categorias de base do automobilismo. Foi campeão do DTM em
+              2015 e teve uma passagem pela Fórmula 1 com as equipes Manor e Sauber. Desde sua entrada na Fórmula E,
+              Wehrlein tem se destacado, conquistando vitórias e poles, e é conhecido por sua consistência e velocidade
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col ">
+        <div class="card espaco-card" style="width: 18rem;">
+          <img src="corredores/porsche2.png" class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">António Félix da Costa, português de 33 anos, também corre pela TAG Heuer Porsche. Ele
+              começou no kart aos nove anos e passou por diversas categorias, incluindo a Fórmula Renault e a GP3. Foi
+              piloto de testes da Red Bull na Fórmula 1 e conquistou o título da Fórmula E na temporada 2019–20. Da
+              Costa é reconhecido por sua habilidade técnica e agressividade nas pistas.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <a id="Instagram" class="fa-brands fa-instagram" href="https://www.instagram.com/artur._nunes/" target="_blank">
+      <img id="insta" src="imagens/insta.jpeg"></a>
+    <a id="Linkedin" href="https://www.linkedin.com/in/artur-nunes-318b92352/" target="_blank"> <img id="linkedin"
+        src="imagens/link.jpg"></a>
+    <p>&copy; Artur 2025. Todos os direitos reservados </p>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>

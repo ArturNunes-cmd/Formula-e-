@@ -1,0 +1,194 @@
+body {
+    background: #00aeff;
+    background: radial-gradient(circle,rgba(0, 174, 255, 0.98) 0%, rgba(250, 250, 250, 1) 100%);
+    scroll-behavior: smooth;
+    padding-top: 70px;
+}
+
+.container-fluid {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: #0da1e6e3;
+    box-shadow: 0 6px 6px rgb(255, 253, 254); 
+}
+
+#logo {
+    width: 80px;
+    height: 80px;
+    margin-left: 10px;
+    margin-right: 20px;
+    border-radius: 50%;
+}
+
+.nav-item{
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+.nav-item a{
+    color: rgb(19, 19, 19);
+    font-size: 23px;
+    text-decoration: none;
+    margin-bottom: 5px;
+}
+
+.col-md-6 p{
+    font-size: 20px;
+}
+
+.navbar-brand{
+    font-size: 25px;
+}
+
+h2{
+    text-align: center;
+    margin-top: 30px;
+    font-family: cursive;
+
+}
+
+h3{
+    text-align: center;
+    margin-top: 50px;
+    font-family: cursive;
+    font-size: 30px;
+    margin-left: 30px;
+}
+
+ul{
+    text-align: center;  
+    font-size: 20px; 
+    list-style-type:none;
+}
+
+#FibradeCarbono, #Linho, #BateriadeÍonsdeLítio,#Alumínio,#Pneus,#CarbonetodeSilício{
+    text-align: center;
+    font-size: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+h4{
+    text-align: center;
+    font-size: 30px;
+    margin-top: 50px;
+    margin-bottom: 30px;
+    font-family: cursive;
+}
+
+.card {
+    width: 95%;
+    margin-left: 100px;
+    border-radius: 30px;
+    background-color: #f8f9fa;
+}
+.card img{
+    height: 450px;
+}
+
+.col-lg-4 p{
+    font-size: 20px;
+    padding-left: 90px;
+}
+
+.table{
+    width: 50%;
+    text-align: center;
+    margin: 0 auto;
+    margin-top: 50px;
+}
+
+h6{
+    text-align: center;
+    font-size: 30px;
+    margin-top: 50px;
+    font-family: cursive;
+}
+
+table{
+    width: 100%;
+    margin-top: 50px;
+    border-collapse: collapse;
+}
+
+#descrição{ 
+    font-size: 25px;
+    padding-left: 42%;
+}
+
+#logos{
+    font-size: 25px;
+    padding-left: 5%;
+}
+
+#Ds{
+    width: 80px;
+    height: 80px;
+    margin-left: 10px;
+    margin-right: 10px;
+    border-radius: 50%;
+}
+
+.jaguar{
+    width: 80px;
+    height: 80px;
+    margin-left: 10px;
+    margin-right: 10px;
+    border-radius: 50%;
+}
+
+.run h6{
+    text-align: center;
+    font-size: 25px;
+    margin-top: 30px;
+    font-family: cursive;
+}
+
+.espaco-card {
+  margin-top: 20px; 
+  padding: 10px;
+  padding-top: 20px; 
+  padding-bottom: 20px;
+  margin-left: 50px;
+}
+
+footer p{
+    text-align: center;
+    background-color: radial-gradient(circle, rgba(119, 155, 42, 1) 0%, rgba(0, 237, 99, 1) 50%, rgba(115, 150, 39, 1) 100%);
+    color: rgb(7, 91, 248);
+    padding: 10px 0;
+    font-size: 25px;
+    position: relative;
+    width: 100%;
+}
+
+#insta{
+    width: 100px;
+    height: 100px;
+    margin-left: 10px;
+    margin-right: 10px;
+    border-radius: 50%;
+}
+
+#linkedin{
+    width: 150px;
+    height: 150px;
+    margin-left: 10px;
+    margin-right: 10px;
+    border-radius: 50%;
+}
+
+#Instagram, #Linkedin {
+    display: flex;
+    font-size: 30px;
+    color: rgb(7, 91, 248);
+    text-align: center;
+    margin-top: 0.2px;
+    justify-content: center;
+    text-decoration: none;
+    margin:40px;
+}
+
